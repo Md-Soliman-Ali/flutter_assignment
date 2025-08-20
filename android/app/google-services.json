@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "132793315861",
+    "firebase_url": "https://ostad-firebase-c563a-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "ostad-firebase-c563a",
+    "storage_bucket": "ostad-firebase-c563a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:132793315861:android:952e44db52c6dd6483541c",
+        "android_client_info": {
+          "package_name": "com.example.flutter_assignment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6PHq5yN4lZwkgpqntGzRVTdTazhLkKPM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:132793315861:android:1dcf6f7995297f8183541c",
+        "android_client_info": {
+          "package_name": "com.example.flutter_ostad"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6PHq5yN4lZwkgpqntGzRVTdTazhLkKPM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
