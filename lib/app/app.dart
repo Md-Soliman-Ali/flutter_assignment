@@ -48,6 +48,7 @@ class _CraftyBayState extends State<CraftyBay> {
           initialRoute: SplashScreen.name,
           onGenerateRoute: onGenerateRoute,
           initialBinding: ControllerBinding(),
+          debugShowCheckedModeBanner: false,
         );
       },
     );
